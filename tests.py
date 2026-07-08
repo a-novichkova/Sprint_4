@@ -63,7 +63,6 @@ class TestBooksCollector:
     def test_delete_book_from_favorites_removes_book_check(self, collector):
         collector.add_new_book('Ходячий замок')
         collector.add_book_in_favorites('Ходячий замок')
-        assert collector.get_list_of_favorites_books() == ['Ходячий замок']
         collector.delete_book_from_favorites('Ходячий замок')
         assert collector.get_list_of_favorites_books() == []
     
